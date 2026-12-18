@@ -1,0 +1,6 @@
+{
+  "name": "Sada — Personal Voice Agent",
+  "description": "Real-time personal AI voice agent with bilingual Urdu and English conversation, custom personas, live transcription, and hands-free notes and timers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
